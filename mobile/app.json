@@ -17,6 +17,11 @@
     "plugins": [
       "expo-web-browser",
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "03b1be3b-c22f-4c82-b906-8702ee24323f"
+      }
+    }
   }
 }
